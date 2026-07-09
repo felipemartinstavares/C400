@@ -20,4 +20,26 @@ def transpor(matriz):
         i = i + 1
     return matrizNova
 
-print(transpor(matriz))
+def somatoriasXY(matriz):
+    matrizSomatorias = []
+    matriztrans = transpor(matriz)
+    matrizSomatorias.append(somatoria(matriztrans[0]))
+    matrizSomatorias.append(somatoria(matriztrans[1]))
+    tempXY = []
+    i = 0
+    for linha in matriztrans:
+        temporario = []
+        j = 0
+        for coluna in linha:
+            temporario.append(coluna * coluna)
+            if(i == 0):
+                tempXY.append(matriz[j][i])
+            else:
+                tempXY[j] = tempXY[j] * matriz[j][i] 
+            j += 1
+        matrizSomatorias.append(somatoria(temporario))
+        i += 1
+    matrizSomatorias.append(somatoria(tempXY))
+    return matrizSomatorias
+
+print(somatoriasXY(matriz))
