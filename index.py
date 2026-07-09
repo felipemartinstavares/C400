@@ -52,4 +52,8 @@ def correlacao(somatorias, n):
     resultado = (n * somatorias[4] - somatorias[0] * somatorias[1]) / (math.sqrt(n * somatorias[2] - somatorias[0] ** 2) * math.sqrt(n * somatorias[3] - somatorias[1] ** 2)) 
     return resultado
 
-print(correlacao(somatoriasXY(matriz), valorN(matriz)))
+def angular(somatorias, n):
+    angularValor = (n * somatorias[4] - somatorias[0] * somatorias[1]) / (n * somatorias[2] - somatorias[0] ** 2)
+    return angularValor
+
+print(angular(somatoriasXY(matriz), valorN(matriz)))
