@@ -1,3 +1,4 @@
+import math
 matriz = [[3, 7], [2, 5], [-1, -1],[4, 9]]
 
 def somatoria(valores):
@@ -46,3 +47,9 @@ def valorN(matriz):
     matrizTrans = transpor(matriz)
     N = matrizTrans[0].__len__()
     return N
+
+def correlacao(somatorias, n):
+    resultado = (n * somatorias[4] - somatorias[0] * somatorias[1]) / (math.sqrt(n * somatorias[2] - somatorias[0] ** 2) * math.sqrt(n * somatorias[3] - somatorias[1] ** 2)) 
+    return resultado
+
+print(correlacao(somatoriasXY(matriz), valorN(matriz)))
