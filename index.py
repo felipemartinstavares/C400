@@ -42,4 +42,7 @@ def somatoriasXY(matriz):
     matrizSomatorias.append(somatoria(tempXY))
     return matrizSomatorias
 
-print(somatoriasXY(matriz))
+def valorN(matriz):
+    matrizTrans = transpor(matriz)
+    N = matrizTrans[0].__len__()
+    return N
