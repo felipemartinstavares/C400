@@ -1,4 +1,4 @@
-somatoria1 = [1, 2, 3, 4]
+matriz = [[3, 7], [2, 5], [-1, -1],[4, 9]]
 
 def somatoria(valores):
     soma = 0
@@ -6,4 +6,18 @@ def somatoria(valores):
         soma = soma + valor
     return soma
 
-print(somatoria(somatoria1))
+def transpor(matriz):
+    matrizNova = []
+    i = 0
+    for linha in matriz:
+        j = 0
+        for coluna in linha:
+            if(i == 0):
+                matrizNova.append([coluna])
+            else:
+                matrizNova[j].append(coluna)
+            j = j + 1  
+        i = i + 1
+    return matrizNova
+
+print(transpor(matriz))
