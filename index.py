@@ -56,4 +56,8 @@ def angular(somatorias, n):
     angularValor = (n * somatorias[4] - somatorias[0] * somatorias[1]) / (n * somatorias[2] - somatorias[0] ** 2)
     return angularValor
 
-print(angular(somatoriasXY(matriz), valorN(matriz)))
+def intercepto(somatorias, n):
+    intercepto = (somatorias[1] - angular(somatorias, n) * somatorias[0]) / n
+    return intercepto
+
+print(intercepto(somatoriasXY(matriz), valorN(matriz)))
