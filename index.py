@@ -1,4 +1,6 @@
 import math
+import os
+import msvcrt
 matriz = [[3, 7], [2, 5], [-1, -1],[4, 9]]
 
 def somatoria(valores):
@@ -60,4 +62,19 @@ def intercepto(somatorias, n):
     intercepto = (somatorias[1] - angular(somatorias, n) * somatorias[0]) / n
     return intercepto
 
-print(intercepto(somatoriasXY(matriz), valorN(matriz)))
+def cls():
+    os.system("cls")
+cls()
+altura = int(input("Altura do terminal:"))
+largura = int(input("Largura do terminal:"))
+cls()
+
+for i in range(altura):
+    linha = ""
+    for j in range(largura):
+        linha = linha + "."
+    print(linha)
+
+while(True):
+    teste = msvcrt.getch()
+    print(teste)
