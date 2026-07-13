@@ -65,16 +65,28 @@ def intercepto(somatorias, n):
 def cls():
     os.system("cls")
 cls()
-altura = int(input("Altura do terminal:"))
-largura = int(input("Largura do terminal:"))
-cls()
-
-for i in range(altura):
-    linha = ""
-    for j in range(largura):
-        linha = linha + "."
-    print(linha)
-
-while(True):
-    teste = msvcrt.getch()
-    print(teste)
+altura = int(15)
+largura = int(201)
+transMatriz = transpor(matriz)
+maiorX = transMatriz[0][0]
+menorX = transMatriz[0][0]
+maiorY = transMatriz[1][0]
+menorY = transMatriz[1][0]
+i = 0
+for coluna in transMatriz:
+    for linha in coluna:
+        if(maiorX < linha and i == 0):
+            maiorX = linha
+        if(maiorY < linha and i == 1):
+            maiorY = linha
+        if(menorX > linha and i == 0):
+            menorX = linha
+        if(menorY > linha and i == 1):
+            menorY = linha
+    i += 1        
+# cls()
+# for i in range(altura):
+#     linha = ""
+#     for j in range(largura):
+#         linha = linha + "."
+#     print(linha)
